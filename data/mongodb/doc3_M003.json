@@ -1,0 +1,165 @@
+{
+  "_id": "M003",
+  "name": "Jordan Rivera",
+  "email": "jordan.rivera@example.com",
+  "join_date": "2026-08-20",
+  "tracking_consent": true,
+  "memberships": [
+    {
+      "membership_id": "MS004",
+      "plan_id": "P002",
+      "plan_name": "Premium",
+      "start_date": "2026-08-20",
+      "end_date": "2027-08-19",
+      "amount_paid": 600,
+      "payment_date": "2026-08-20",
+      "wearables": [
+        {
+          "device_id": "D001",
+          "model": "Fitbit Charge 6",
+          "manufacturer": "Fitbit"
+        }
+      ]
+    }
+  ],
+  "workout_history": [
+    {
+      "activity_record_num": 1,
+      "activity_id": "A001",
+      "activity_name": "Treadmill",
+      "activity_type": "cardio",
+      "started_at": "2026-11-22T06:30:00",
+      "ended_at": "2026-11-22T07:15:00",
+      "duration_min": 45,
+      "calories_burned": 410,
+      "details": {
+        "cardio_distance_km": 6.0
+      },
+      "device_id": "D001",
+      "avg_heart_rate": 145,
+      "max_heart_rate": 171,
+      "heart_rate_readings": [
+        {
+          "recorded_at": "2026-11-22T06:35:00",
+          "bpm": 118
+        },
+        {
+          "recorded_at": "2026-11-22T06:40:00",
+          "bpm": 134
+        },
+        {
+          "recorded_at": "2026-11-22T06:45:00",
+          "bpm": 146
+        },
+        {
+          "recorded_at": "2026-11-22T06:50:00",
+          "bpm": 152
+        },
+        {
+          "recorded_at": "2026-11-22T06:55:00",
+          "bpm": 158
+        },
+        {
+          "recorded_at": "2026-11-22T07:00:00",
+          "bpm": 171
+        },
+        {
+          "recorded_at": "2026-11-22T07:05:00",
+          "bpm": 149
+        },
+        {
+          "recorded_at": "2026-11-22T07:10:00",
+          "bpm": 128
+        }
+      ]
+    },
+    {
+      "activity_record_num": 2,
+      "activity_id": "A002",
+      "activity_name": "Stationary Bike",
+      "activity_type": "cardio",
+      "started_at": "2026-11-26T17:30:00",
+      "ended_at": "2026-11-26T18:00:00",
+      "duration_min": 30,
+      "calories_burned": 280,
+      "details": {
+        "cardio_distance_km": 14.5
+      },
+      "device_id": "D001",
+      "avg_heart_rate": 139,
+      "max_heart_rate": 160,
+      "heart_rate_readings": [
+        {
+          "recorded_at": "2026-11-26T17:35:00",
+          "bpm": 122
+        },
+        {
+          "recorded_at": "2026-11-26T17:45:00",
+          "bpm": 141
+        },
+        {
+          "recorded_at": "2026-11-26T17:50:00",
+          "bpm": 160
+        },
+        {
+          "recorded_at": "2026-11-26T17:55:00",
+          "bpm": 133
+        }
+      ]
+    },
+    {
+      "activity_record_num": 3,
+      "activity_id": "A004",
+      "activity_name": "Bench Press",
+      "activity_type": "weights",
+      "started_at": "2026-11-29T18:00:00",
+      "ended_at": "2026-11-29T18:35:00",
+      "duration_min": 35,
+      "calories_burned": 170,
+      "details": {
+        "weight_lbs": 85,
+        "weight_sets_cnt": 4,
+        "repetitions_per_set": 8
+      }
+    },
+    {
+      "activity_record_num": 4,
+      "activity_id": "A003",
+      "activity_name": "Rowing Machine",
+      "activity_type": "cardio",
+      "started_at": "2026-12-02T07:00:00",
+      "ended_at": "2026-12-02T07:30:00",
+      "duration_min": 30,
+      "calories_burned": 300,
+      "details": {
+        "cardio_distance_km": 6.2
+      },
+      "device_id": "D001",
+      "avg_heart_rate": 149,
+      "max_heart_rate": 168,
+      "heart_rate_readings": [
+        {
+          "recorded_at": "2026-12-02T07:05:00",
+          "bpm": 130
+        },
+        {
+          "recorded_at": "2026-12-02T07:10:00",
+          "bpm": 152
+        },
+        {
+          "recorded_at": "2026-12-02T07:15:00",
+          "bpm": 168
+        },
+        {
+          "recorded_at": "2026-12-02T07:20:00",
+          "bpm": 155
+        },
+        {
+          "recorded_at": "2026-12-02T07:25:00",
+          "bpm": 138
+        }
+      ]
+    }
+  ],
+  "class_bookings": []
+}

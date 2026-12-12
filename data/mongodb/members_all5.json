@@ -1,0 +1,689 @@
+[
+  {
+    "_id": "M001",
+    "name": "Alice Chen",
+    "email": "alice.chen@example.com",
+    "join_date": "2026-09-01",
+    "tracking_consent": true,
+    "memberships": [
+      {
+        "membership_id": "MS001",
+        "plan_id": "P002",
+        "plan_name": "Premium",
+        "start_date": "2026-09-01",
+        "end_date": "2027-08-31",
+        "amount_paid": 600,
+        "payment_date": "2026-09-01"
+      }
+    ],
+    "workout_history": [
+      {
+        "activity_record_num": 1,
+        "activity_id": "A001",
+        "activity_name": "Treadmill",
+        "activity_type": "cardio",
+        "started_at": "2026-11-10T17:00:00",
+        "ended_at": "2026-11-10T17:45:00",
+        "duration_min": 45,
+        "calories_burned": 320,
+        "details": {
+          "cardio_distance_km": 4.8
+        }
+      },
+      {
+        "activity_record_num": 2,
+        "activity_id": "A004",
+        "activity_name": "Bench Press",
+        "activity_type": "weights",
+        "started_at": "2026-11-12T18:00:00",
+        "ended_at": "2026-11-12T18:30:00",
+        "duration_min": 30,
+        "calories_burned": 150,
+        "details": {
+          "weight_lbs": 60,
+          "weight_sets_cnt": 3,
+          "repetitions_per_set": 10
+        }
+      },
+      {
+        "activity_record_num": 3,
+        "activity_id": "A007",
+        "activity_name": "Bouldering Wall",
+        "activity_type": "climbing",
+        "started_at": "2026-11-15T10:00:00",
+        "ended_at": "2026-11-15T10:40:00",
+        "duration_min": 40,
+        "calories_burned": 260,
+        "details": {
+          "climbing_is_completed": true
+        }
+      },
+      {
+        "activity_record_num": 4,
+        "activity_id": "A010",
+        "activity_name": "Yoga",
+        "activity_type": "fitness_class",
+        "booking_id": "B001",
+        "started_at": "2026-11-18T18:00:00",
+        "ended_at": "2026-11-18T19:00:00",
+        "duration_min": 60,
+        "calories_burned": 180
+      },
+      {
+        "activity_record_num": 5,
+        "activity_id": "A003",
+        "activity_name": "Rowing Machine",
+        "activity_type": "cardio",
+        "started_at": "2026-11-20T07:30:00",
+        "ended_at": "2026-11-20T08:00:00",
+        "duration_min": 30,
+        "calories_burned": 240,
+        "details": {
+          "cardio_distance_km": 6.0
+        }
+      },
+      {
+        "activity_record_num": 6,
+        "activity_id": "A007",
+        "activity_name": "Bouldering Wall",
+        "activity_type": "climbing",
+        "started_at": "2026-11-24T10:00:00",
+        "ended_at": "2026-11-24T10:30:00",
+        "duration_min": 30,
+        "calories_burned": 200,
+        "details": {
+          "climbing_is_completed": false
+        }
+      },
+      {
+        "activity_record_num": 7,
+        "activity_id": "A011",
+        "activity_name": "HIIT",
+        "activity_type": "fitness_class",
+        "booking_id": "B002",
+        "started_at": "2026-11-25T18:30:00",
+        "ended_at": "2026-11-25T19:15:00",
+        "duration_min": 45,
+        "calories_burned": 400
+      },
+      {
+        "activity_record_num": 8,
+        "activity_id": "A005",
+        "activity_name": "Squat Rack",
+        "activity_type": "weights",
+        "started_at": "2026-11-30T18:00:00",
+        "ended_at": "2026-11-30T18:40:00",
+        "duration_min": 40,
+        "calories_burned": 210,
+        "details": {
+          "weight_lbs": 95,
+          "weight_sets_cnt": 4,
+          "repetitions_per_set": 8
+        }
+      }
+    ],
+    "class_bookings": [
+      {
+        "booking_id": "B001",
+        "activity_id": "A010",
+        "class_name": "Yoga",
+        "session_start_date": "2026-11-18",
+        "session_start_hour": "18:00",
+        "duration_min": 60,
+        "instructor": {
+          "instructor_id": "I001",
+          "name": "Emma Lee"
+        },
+        "session_status": "completed",
+        "booking_status": "booked",
+        "attended": true,
+        "class_rating": 5,
+        "rpe_score": 4
+      },
+      {
+        "booking_id": "B002",
+        "activity_id": "A011",
+        "class_name": "HIIT",
+        "session_start_date": "2026-11-25",
+        "session_start_hour": "18:30",
+        "duration_min": 45,
+        "instructor": {
+          "instructor_id": "I003",
+          "name": "Marcus Diaz"
+        },
+        "session_status": "completed",
+        "booking_status": "booked",
+        "attended": true,
+        "class_rating": 4,
+        "rpe_score": 8
+      }
+    ]
+  },
+  {
+    "_id": "M002",
+    "name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "join_date": "2026-06-15",
+    "tracking_consent": false,
+    "memberships": [
+      {
+        "membership_id": "MS002",
+        "plan_id": "P001",
+        "plan_name": "Basic",
+        "start_date": "2026-06-15",
+        "end_date": "2026-09-14",
+        "amount_paid": 90,
+        "payment_date": "2026-06-15",
+        "cancelled_on": "2026-09-10"
+      },
+      {
+        "membership_id": "MS003",
+        "plan_id": "P002",
+        "plan_name": "Premium",
+        "start_date": "2026-09-15",
+        "end_date": "2027-09-14",
+        "amount_paid": 600,
+        "payment_date": "2026-09-15"
+      }
+    ],
+    "workout_history": [
+      {
+        "activity_record_num": 1,
+        "activity_id": "A012",
+        "activity_name": "Spin",
+        "activity_type": "fitness_class",
+        "booking_id": "B003",
+        "started_at": "2026-11-17T07:00:00",
+        "ended_at": "2026-11-17T07:45:00",
+        "duration_min": 45,
+        "calories_burned": 380
+      },
+      {
+        "activity_record_num": 2,
+        "activity_id": "A006",
+        "activity_name": "Lat Pulldown",
+        "activity_type": "weights",
+        "started_at": "2026-11-21T09:00:00",
+        "ended_at": "2026-11-21T09:30:00",
+        "duration_min": 30,
+        "calories_burned": 140,
+        "details": {
+          "weight_lbs": 70,
+          "weight_sets_cnt": 3,
+          "repetitions_per_set": 12
+        }
+      },
+      {
+        "activity_record_num": 3,
+        "activity_id": "A012",
+        "activity_name": "Spin",
+        "activity_type": "fitness_class",
+        "booking_id": "B007",
+        "started_at": "2026-12-03T07:00:00",
+        "ended_at": "2026-12-03T07:45:00",
+        "duration_min": 45,
+        "calories_burned": 420
+      }
+    ],
+    "class_bookings": [
+      {
+        "booking_id": "B003",
+        "activity_id": "A012",
+        "class_name": "Spin",
+        "session_start_date": "2026-11-17",
+        "session_start_hour": "07:00",
+        "duration_min": 45,
+        "instructor": {
+          "instructor_id": "I003",
+          "name": "Marcus Diaz"
+        },
+        "session_status": "completed",
+        "booking_status": "booked",
+        "attended": true,
+        "class_rating": 4,
+        "rpe_score": 7
+      },
+      {
+        "booking_id": "B004",
+        "activity_id": "A010",
+        "class_name": "Yoga",
+        "session_start_date": "2026-11-19",
+        "session_start_hour": "18:00",
+        "duration_min": 60,
+        "instructor": {
+          "instructor_id": "I001",
+          "name": "Emma Lee"
+        },
+        "session_status": "completed",
+        "booking_status": "booked",
+        "attended": false
+      },
+      {
+        "booking_id": "B005",
+        "activity_id": "A011",
+        "class_name": "HIIT",
+        "session_start_date": "2026-11-24",
+        "session_start_hour": "18:30",
+        "duration_min": 45,
+        "instructor": {
+          "instructor_id": "I003",
+          "name": "Marcus Diaz"
+        },
+        "session_status": "completed",
+        "booking_status": "cancelled"
+      },
+      {
+        "booking_id": "B006",
+        "activity_id": "A010",
+        "class_name": "Yoga",
+        "session_start_date": "2026-12-09",
+        "session_start_hour": "18:00",
+        "duration_min": 60,
+        "instructor": {
+          "instructor_id": "I001",
+          "name": "Emma Lee"
+        },
+        "session_status": "scheduled",
+        "booking_status": "waitlisted"
+      },
+      {
+        "booking_id": "B007",
+        "activity_id": "A012",
+        "class_name": "Spin",
+        "session_start_date": "2026-12-03",
+        "session_start_hour": "07:00",
+        "duration_min": 45,
+        "instructor": {
+          "instructor_id": "I003",
+          "name": "Marcus Diaz"
+        },
+        "session_status": "completed",
+        "booking_status": "booked",
+        "attended": true,
+        "class_rating": 5,
+        "rpe_score": 8
+      }
+    ]
+  },
+  {
+    "_id": "M003",
+    "name": "Jordan Rivera",
+    "email": "jordan.rivera@example.com",
+    "join_date": "2026-08-20",
+    "tracking_consent": true,
+    "memberships": [
+      {
+        "membership_id": "MS004",
+        "plan_id": "P002",
+        "plan_name": "Premium",
+        "start_date": "2026-08-20",
+        "end_date": "2027-08-19",
+        "amount_paid": 600,
+        "payment_date": "2026-08-20",
+        "wearables": [
+          {
+            "device_id": "D001",
+            "model": "Fitbit Charge 6",
+            "manufacturer": "Fitbit"
+          }
+        ]
+      }
+    ],
+    "workout_history": [
+      {
+        "activity_record_num": 1,
+        "activity_id": "A001",
+        "activity_name": "Treadmill",
+        "activity_type": "cardio",
+        "started_at": "2026-11-22T06:30:00",
+        "ended_at": "2026-11-22T07:15:00",
+        "duration_min": 45,
+        "calories_burned": 410,
+        "details": {
+          "cardio_distance_km": 6.0
+        },
+        "device_id": "D001",
+        "avg_heart_rate": 145,
+        "max_heart_rate": 171,
+        "heart_rate_readings": [
+          {
+            "recorded_at": "2026-11-22T06:35:00",
+            "bpm": 118
+          },
+          {
+            "recorded_at": "2026-11-22T06:40:00",
+            "bpm": 134
+          },
+          {
+            "recorded_at": "2026-11-22T06:45:00",
+            "bpm": 146
+          },
+          {
+            "recorded_at": "2026-11-22T06:50:00",
+            "bpm": 152
+          },
+          {
+            "recorded_at": "2026-11-22T06:55:00",
+            "bpm": 158
+          },
+          {
+            "recorded_at": "2026-11-22T07:00:00",
+            "bpm": 171
+          },
+          {
+            "recorded_at": "2026-11-22T07:05:00",
+            "bpm": 149
+          },
+          {
+            "recorded_at": "2026-11-22T07:10:00",
+            "bpm": 128
+          }
+        ]
+      },
+      {
+        "activity_record_num": 2,
+        "activity_id": "A002",
+        "activity_name": "Stationary Bike",
+        "activity_type": "cardio",
+        "started_at": "2026-11-26T17:30:00",
+        "ended_at": "2026-11-26T18:00:00",
+        "duration_min": 30,
+        "calories_burned": 280,
+        "details": {
+          "cardio_distance_km": 14.5
+        },
+        "device_id": "D001",
+        "avg_heart_rate": 139,
+        "max_heart_rate": 160,
+        "heart_rate_readings": [
+          {
+            "recorded_at": "2026-11-26T17:35:00",
+            "bpm": 122
+          },
+          {
+            "recorded_at": "2026-11-26T17:45:00",
+            "bpm": 141
+          },
+          {
+            "recorded_at": "2026-11-26T17:50:00",
+            "bpm": 160
+          },
+          {
+            "recorded_at": "2026-11-26T17:55:00",
+            "bpm": 133
+          }
+        ]
+      },
+      {
+        "activity_record_num": 3,
+        "activity_id": "A004",
+        "activity_name": "Bench Press",
+        "activity_type": "weights",
+        "started_at": "2026-11-29T18:00:00",
+        "ended_at": "2026-11-29T18:35:00",
+        "duration_min": 35,
+        "calories_burned": 170,
+        "details": {
+          "weight_lbs": 85,
+          "weight_sets_cnt": 4,
+          "repetitions_per_set": 8
+        }
+      },
+      {
+        "activity_record_num": 4,
+        "activity_id": "A003",
+        "activity_name": "Rowing Machine",
+        "activity_type": "cardio",
+        "started_at": "2026-12-02T07:00:00",
+        "ended_at": "2026-12-02T07:30:00",
+        "duration_min": 30,
+        "calories_burned": 300,
+        "details": {
+          "cardio_distance_km": 6.2
+        },
+        "device_id": "D001",
+        "avg_heart_rate": 149,
+        "max_heart_rate": 168,
+        "heart_rate_readings": [
+          {
+            "recorded_at": "2026-12-02T07:05:00",
+            "bpm": 130
+          },
+          {
+            "recorded_at": "2026-12-02T07:10:00",
+            "bpm": 152
+          },
+          {
+            "recorded_at": "2026-12-02T07:15:00",
+            "bpm": 168
+          },
+          {
+            "recorded_at": "2026-12-02T07:20:00",
+            "bpm": 155
+          },
+          {
+            "recorded_at": "2026-12-02T07:25:00",
+            "bpm": 138
+          }
+        ]
+      }
+    ],
+    "class_bookings": []
+  },
+  {
+    "_id": "M004",
+    "name": "Daniel Okafor",
+    "email": "daniel.okafor@example.com",
+    "join_date": "2026-07-10",
+    "tracking_consent": false,
+    "personal_trainer": {
+      "instructor_id": "I002",
+      "name": "Ryan Park"
+    },
+    "injury_notes": "Recovering from right shoulder strain; avoid overhead lifts",
+    "memberships": [
+      {
+        "membership_id": "MS005",
+        "plan_id": "P002",
+        "plan_name": "Premium",
+        "start_date": "2026-07-10",
+        "end_date": "2027-07-09",
+        "amount_paid": 600,
+        "payment_date": "2026-07-10"
+      }
+    ],
+    "workout_history": [
+      {
+        "activity_record_num": 1,
+        "activity_id": "A001",
+        "activity_name": "Treadmill",
+        "activity_type": "cardio",
+        "started_at": "2026-11-09T18:00:00",
+        "ended_at": "2026-11-09T18:40:00",
+        "duration_min": 40,
+        "calories_burned": 300,
+        "details": {
+          "cardio_distance_km": 4.5
+        }
+      },
+      {
+        "activity_record_num": 2,
+        "activity_id": "A006",
+        "activity_name": "Lat Pulldown",
+        "activity_type": "weights",
+        "started_at": "2026-11-16T18:00:00",
+        "ended_at": "2026-11-16T18:30:00",
+        "duration_min": 30,
+        "calories_burned": 130,
+        "details": {
+          "weight_lbs": 80,
+          "weight_sets_cnt": 3,
+          "repetitions_per_set": 10
+        }
+      },
+      {
+        "activity_record_num": 3,
+        "activity_id": "A010",
+        "activity_name": "Yoga",
+        "activity_type": "fitness_class",
+        "booking_id": "B008",
+        "started_at": "2026-11-23T18:00:00",
+        "ended_at": "2026-11-23T19:00:00",
+        "duration_min": 60,
+        "calories_burned": 170
+      },
+      {
+        "activity_record_num": 4,
+        "activity_id": "A005",
+        "activity_name": "Squat Rack",
+        "activity_type": "weights",
+        "started_at": "2026-12-01T18:00:00",
+        "ended_at": "2026-12-01T18:35:00",
+        "duration_min": 35,
+        "calories_burned": 200,
+        "details": {
+          "weight_lbs": 115,
+          "weight_sets_cnt": 4,
+          "repetitions_per_set": 8
+        }
+      }
+    ],
+    "class_bookings": [
+      {
+        "booking_id": "B008",
+        "activity_id": "A010",
+        "class_name": "Yoga",
+        "session_start_date": "2026-11-23",
+        "session_start_hour": "18:00",
+        "duration_min": 60,
+        "instructor": {
+          "instructor_id": "I001",
+          "name": "Emma Lee"
+        },
+        "session_status": "completed",
+        "booking_status": "booked",
+        "attended": true,
+        "class_rating": 5,
+        "rpe_score": 3
+      },
+      {
+        "booking_id": "B009",
+        "activity_id": "A011",
+        "class_name": "HIIT",
+        "session_start_date": "2026-12-08",
+        "session_start_hour": "18:30",
+        "duration_min": 45,
+        "instructor": {
+          "instructor_id": "I003",
+          "name": "Marcus Diaz"
+        },
+        "session_status": "scheduled",
+        "booking_status": "waitlisted"
+      }
+    ]
+  },
+  {
+    "_id": "M005",
+    "name": "Mei Tanaka",
+    "email": "mei.tanaka@example.com",
+    "join_date": "2026-10-05",
+    "tracking_consent": true,
+    "memberships": [
+      {
+        "membership_id": "MS006",
+        "plan_id": "P003",
+        "plan_name": "Student",
+        "start_date": "2026-10-05",
+        "end_date": "2027-04-04",
+        "amount_paid": 240,
+        "payment_date": "2026-10-05",
+        "wearables": [
+          {
+            "device_id": "D002",
+            "model": "Forerunner 265",
+            "manufacturer": "Garmin"
+          },
+          {
+            "device_id": "D003",
+            "model": "Apple Watch Series 10",
+            "manufacturer": "Apple"
+          }
+        ]
+      }
+    ],
+    "workout_history": [
+      {
+        "activity_record_num": 1,
+        "activity_id": "A001",
+        "activity_name": "Treadmill",
+        "activity_type": "cardio",
+        "started_at": "2026-11-28T08:00:00",
+        "ended_at": "2026-11-28T08:40:00",
+        "duration_min": 40,
+        "calories_burned": 340,
+        "details": {
+          "cardio_distance_km": 5.5
+        },
+        "device_id": "D002",
+        "avg_heart_rate": 148,
+        "max_heart_rate": 166,
+        "heart_rate_readings": [
+          {
+            "recorded_at": "2026-11-28T08:10:00",
+            "bpm": 128
+          },
+          {
+            "recorded_at": "2026-11-28T08:20:00",
+            "bpm": 150
+          },
+          {
+            "recorded_at": "2026-11-28T08:30:00",
+            "bpm": 166
+          }
+        ]
+      },
+      {
+        "activity_record_num": 2,
+        "activity_id": "A002",
+        "activity_name": "Stationary Bike",
+        "activity_type": "cardio",
+        "started_at": "2026-12-02T17:00:00",
+        "ended_at": "2026-12-02T17:30:00",
+        "duration_min": 30,
+        "calories_burned": 270,
+        "details": {
+          "cardio_distance_km": 13.0
+        },
+        "device_id": "D003",
+        "avg_heart_rate": 141,
+        "max_heart_rate": 158,
+        "heart_rate_readings": [
+          {
+            "recorded_at": "2026-12-02T17:10:00",
+            "bpm": 124
+          },
+          {
+            "recorded_at": "2026-12-02T17:20:00",
+            "bpm": 158
+          }
+        ]
+      }
+    ],
+    "class_bookings": [
+      {
+        "booking_id": "B010",
+        "activity_id": "A012",
+        "class_name": "Spin",
+        "session_start_date": "2026-12-10",
+        "session_start_hour": "07:00",
+        "duration_min": 45,
+        "instructor": {
+          "instructor_id": "I003",
+          "name": "Marcus Diaz"
+        },
+        "session_status": "scheduled",
+        "booking_status": "booked"
+      }
+    ]
+  }
+]

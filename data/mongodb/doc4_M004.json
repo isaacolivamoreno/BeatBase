@@ -1,0 +1,113 @@
+
+{
+  "_id": "M004",
+  "name": "Daniel Okafor",
+  "email": "daniel.okafor@example.com",
+  "join_date": "2026-07-10",
+  "tracking_consent": false,
+  "personal_trainer": {
+    "instructor_id": "I002",
+    "name": "Ryan Park"
+  },
+  "injury_notes": "Recovering from right shoulder strain; avoid overhead lifts",
+  "memberships": [
+    {
+      "membership_id": "MS005",
+      "plan_id": "P002",
+      "plan_name": "Premium",
+      "start_date": "2026-07-10",
+      "end_date": "2027-07-09",
+      "amount_paid": 600,
+      "payment_date": "2026-07-10"
+    }
+  ],
+  "workout_history": [
+    {
+      "activity_record_num": 1,
+      "activity_id": "A001",
+      "activity_name": "Treadmill",
+      "activity_type": "cardio",
+      "started_at": "2026-11-09T18:00:00",
+      "ended_at": "2026-11-09T18:40:00",
+      "duration_min": 40,
+      "calories_burned": 300,
+      "details": {
+        "cardio_distance_km": 4.5
+      }
+    },
+    {
+      "activity_record_num": 2,
+      "activity_id": "A006",
+      "activity_name": "Lat Pulldown",
+      "activity_type": "weights",
+      "started_at": "2026-11-16T18:00:00",
+      "ended_at": "2026-11-16T18:30:00",
+      "duration_min": 30,
+      "calories_burned": 130,
+      "details": {
+        "weight_lbs": 80,
+        "weight_sets_cnt": 3,
+        "repetitions_per_set": 10
+      }
+    },
+    {
+      "activity_record_num": 3,
+      "activity_id": "A010",
+      "activity_name": "Yoga",
+      "activity_type": "fitness_class",
+      "booking_id": "B008",
+      "started_at": "2026-11-23T18:00:00",
+      "ended_at": "2026-11-23T19:00:00",
+      "duration_min": 60,
+      "calories_burned": 170
+    },
+    {
+      "activity_record_num": 4,
+      "activity_id": "A005",
+      "activity_name": "Squat Rack",
+      "activity_type": "weights",
+      "started_at": "2026-12-01T18:00:00",
+      "ended_at": "2026-12-01T18:35:00",
+      "duration_min": 35,
+      "calories_burned": 200,
+      "details": {
+        "weight_lbs": 115,
+        "weight_sets_cnt": 4,
+        "repetitions_per_set": 8
+      }
+    }
+  ],
+  "class_bookings": [
+    {
+      "booking_id": "B008",
+      "activity_id": "A010",
+      "class_name": "Yoga",
+      "session_start_date": "2026-11-23",
+      "session_start_hour": "18:00",
+      "duration_min": 60,
+      "instructor": {
+        "instructor_id": "I001",
+        "name": "Emma Lee"
+      },
+      "session_status": "completed",
+      "booking_status": "booked",
+      "attended": true,
+      "class_rating": 5,
+      "rpe_score": 3
+    },
+    {
+      "booking_id": "B009",
+      "activity_id": "A011",
+      "class_name": "HIIT",
+      "session_start_date": "2026-12-08",
+      "session_start_hour": "18:30",
+      "duration_min": 45,
+      "instructor": {
+        "instructor_id": "I003",
+        "name": "Marcus Diaz"
+      },
+      "session_status": "scheduled",
+      "booking_status": "waitlisted"
+    }
+  ]
+}

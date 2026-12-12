@@ -1,0 +1,160 @@
+{
+  "_id": "M001",
+  "name": "Alice Chen",
+  "email": "alice.chen@example.com",
+  "join_date": "2026-09-01",
+  "tracking_consent": true,
+  "memberships": [
+    {
+      "membership_id": "MS001",
+      "plan_id": "P002",
+      "plan_name": "Premium",
+      "start_date": "2026-09-01",
+      "end_date": "2027-08-31",
+      "amount_paid": 600,
+      "payment_date": "2026-09-01"
+    }
+  ],
+  "workout_history": [
+    {
+      "activity_record_num": 1,
+      "activity_id": "A001",
+      "activity_name": "Treadmill",
+      "activity_type": "cardio",
+      "started_at": "2026-11-10T17:00:00",
+      "ended_at": "2026-11-10T17:45:00",
+      "duration_min": 45,
+      "calories_burned": 320,
+      "details": {
+        "cardio_distance_km": 4.8
+      }
+    },
+    {
+      "activity_record_num": 2,
+      "activity_id": "A004",
+      "activity_name": "Bench Press",
+      "activity_type": "weights",
+      "started_at": "2026-11-12T18:00:00",
+      "ended_at": "2026-11-12T18:30:00",
+      "duration_min": 30,
+      "calories_burned": 150,
+      "details": {
+        "weight_lbs": 60,
+        "weight_sets_cnt": 3,
+        "repetitions_per_set": 10
+      }
+    },
+    {
+      "activity_record_num": 3,
+      "activity_id": "A007",
+      "activity_name": "Bouldering Wall",
+      "activity_type": "climbing",
+      "started_at": "2026-11-15T10:00:00",
+      "ended_at": "2026-11-15T10:40:00",
+      "duration_min": 40,
+      "calories_burned": 260,
+      "details": {
+        "climbing_is_completed": true
+      }
+    },
+    {
+      "activity_record_num": 4,
+      "activity_id": "A010",
+      "activity_name": "Yoga",
+      "activity_type": "fitness_class",
+      "booking_id": "B001",
+      "started_at": "2026-11-18T18:00:00",
+      "ended_at": "2026-11-18T19:00:00",
+      "duration_min": 60,
+      "calories_burned": 180
+    },
+    {
+      "activity_record_num": 5,
+      "activity_id": "A003",
+      "activity_name": "Rowing Machine",
+      "activity_type": "cardio",
+      "started_at": "2026-11-20T07:30:00",
+      "ended_at": "2026-11-20T08:00:00",
+      "duration_min": 30,
+      "calories_burned": 240,
+      "details": {
+        "cardio_distance_km": 6.0
+      }
+    },
+    {
+      "activity_record_num": 6,
+      "activity_id": "A007",
+      "activity_name": "Bouldering Wall",
+      "activity_type": "climbing",
+      "started_at": "2026-11-24T10:00:00",
+      "ended_at": "2026-11-24T10:30:00",
+      "duration_min": 30,
+      "calories_burned": 200,
+      "details": {
+        "climbing_is_completed": false
+      }
+    },
+    {
+      "activity_record_num": 7,
+      "activity_id": "A011",
+      "activity_name": "HIIT",
+      "activity_type": "fitness_class",
+      "booking_id": "B002",
+      "started_at": "2026-11-25T18:30:00",
+      "ended_at": "2026-11-25T19:15:00",
+      "duration_min": 45,
+      "calories_burned": 400
+    },
+    {
+      "activity_record_num": 8,
+      "activity_id": "A005",
+      "activity_name": "Squat Rack",
+      "activity_type": "weights",
+      "started_at": "2026-11-30T18:00:00",
+      "ended_at": "2026-11-30T18:40:00",
+      "duration_min": 40,
+      "calories_burned": 210,
+      "details": {
+        "weight_lbs": 95,
+        "weight_sets_cnt": 4,
+        "repetitions_per_set": 8
+      }
+    }
+  ],
+  "class_bookings": [
+    {
+      "booking_id": "B001",
+      "activity_id": "A010",
+      "class_name": "Yoga",
+      "session_start_date": "2026-11-18",
+      "session_start_hour": "18:00",
+      "duration_min": 60,
+      "instructor": {
+        "instructor_id": "I001",
+        "name": "Emma Lee"
+      },
+      "session_status": "completed",
+      "booking_status": "booked",
+      "attended": true,
+      "class_rating": 5,
+      "rpe_score": 4
+    },
+    {
+      "booking_id": "B002",
+      "activity_id": "A011",
+      "class_name": "HIIT",
+      "session_start_date": "2026-11-25",
+      "session_start_hour": "18:30",
+      "duration_min": 45,
+      "instructor": {
+        "instructor_id": "I003",
+        "name": "Marcus Diaz"
+      },
+      "session_status": "completed",
+      "booking_status": "booked",
+      "attended": true,
+      "class_rating": 4,
+      "rpe_score": 8
+    }
+  ]
+}

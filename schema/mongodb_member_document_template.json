@@ -1,0 +1,88 @@
+{
+  "_id": "M001",
+  "name": "Alice Chen",
+  "email": "alice@example.com",
+  "join_date": "2026-09-01",
+  "tracking_consent": true,
+  "personal_trainer": {
+    "instructor_id": "I002",
+    "name": "Ryan Park"
+  },
+  "injury_notes": "Mild left knee strain; avoid high-impact jumps",
+  "memberships": [
+    {
+      "membership_id": "MS001",
+      "plan_id": "P002",
+      "plan_name": "Premium",
+      "start_date": "2026-09-01",
+      "end_date": "2027-08-31",
+      "amount_paid": 600,
+      "payment_date": "2026-09-01",
+      "wearables": [
+        {
+          "device_id": "D001",
+          "model": "Fitbit Charge 6",
+          "manufacturer": "Fitbit"
+        }
+      ]
+    }
+  ],
+  "workout_history": [
+    {
+      "activity_record_num": 1,
+      "activity_id": "A001",
+      "activity_name": "Treadmill",
+      "activity_type": "cardio",
+      "started_at": "2026-12-01T17:00:00",
+      "ended_at": "2026-12-01T17:50:00",
+      "duration_min": 50,
+      "calories_burned": 350,
+      "details": {
+        "cardio_distance_km": 5.2
+      },
+      "device_id": "D001",
+      "avg_heart_rate": 136,
+      "max_heart_rate": 155,
+      "heart_rate_readings": [
+        {
+          "recorded_at": "2026-12-01T17:10:00",
+          "bpm": 125
+        },
+        {
+          "recorded_at": "2026-12-01T17:20:00",
+          "bpm": 148
+        }
+      ]
+    },
+    {
+      "activity_record_num": 2,
+      "activity_id": "A010",
+      "activity_name": "Yoga",
+      "activity_type": "fitness_class",
+      "booking_id": "B001",
+      "started_at": "2026-12-02T18:00:00",
+      "ended_at": "2026-12-02T19:00:00",
+      "duration_min": 60,
+      "calories_burned": 180
+    }
+  ],
+  "class_bookings": [
+    {
+      "booking_id": "B001",
+      "activity_id": "A010",
+      "class_name": "Yoga",
+      "session_start_date": "2026-12-02",
+      "session_start_hour": "18:00",
+      "duration_min": 60,
+      "instructor": {
+        "instructor_id": "I001",
+        "name": "Emma Lee"
+      },
+      "session_status": "completed",
+      "booking_status": "booked",
+      "attended": true,
+      "class_rating": 5,
+      "rpe_score": 4
+    }
+  ]
+}

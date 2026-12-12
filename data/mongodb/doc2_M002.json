@@ -1,0 +1,146 @@
+{
+  "_id": "M002",
+  "name": "Priya Nair",
+  "email": "priya.nair@example.com",
+  "join_date": "2026-06-15",
+  "tracking_consent": false,
+  "memberships": [
+    {
+      "membership_id": "MS002",
+      "plan_id": "P001",
+      "plan_name": "Basic",
+      "start_date": "2026-06-15",
+      "end_date": "2026-09-14",
+      "amount_paid": 90,
+      "payment_date": "2026-06-15",
+      "cancelled_on": "2026-09-10"
+    },
+    {
+      "membership_id": "MS003",
+      "plan_id": "P002",
+      "plan_name": "Premium",
+      "start_date": "2026-09-15",
+      "end_date": "2027-09-14",
+      "amount_paid": 600,
+      "payment_date": "2026-09-15"
+    }
+  ],
+  "workout_history": [
+    {
+      "activity_record_num": 1,
+      "activity_id": "A012",
+      "activity_name": "Spin",
+      "activity_type": "fitness_class",
+      "booking_id": "B003",
+      "started_at": "2026-11-17T07:00:00",
+      "ended_at": "2026-11-17T07:45:00",
+      "duration_min": 45,
+      "calories_burned": 380
+    },
+    {
+      "activity_record_num": 2,
+      "activity_id": "A006",
+      "activity_name": "Lat Pulldown",
+      "activity_type": "weights",
+      "started_at": "2026-11-21T09:00:00",
+      "ended_at": "2026-11-21T09:30:00",
+      "duration_min": 30,
+      "calories_burned": 140,
+      "details": {
+        "weight_lbs": 70,
+        "weight_sets_cnt": 3,
+        "repetitions_per_set": 12
+      }
+    },
+    {
+      "activity_record_num": 3,
+      "activity_id": "A012",
+      "activity_name": "Spin",
+      "activity_type": "fitness_class",
+      "booking_id": "B007",
+      "started_at": "2026-12-03T07:00:00",
+      "ended_at": "2026-12-03T07:45:00",
+      "duration_min": 45,
+      "calories_burned": 420
+    }
+  ],
+  "class_bookings": [
+    {
+      "booking_id": "B003",
+      "activity_id": "A012",
+      "class_name": "Spin",
+      "session_start_date": "2026-11-17",
+      "session_start_hour": "07:00",
+      "duration_min": 45,
+      "instructor": {
+        "instructor_id": "I003",
+        "name": "Marcus Diaz"
+      },
+      "session_status": "completed",
+      "booking_status": "booked",
+      "attended": true,
+      "class_rating": 4,
+      "rpe_score": 7
+    },
+    {
+      "booking_id": "B004",
+      "activity_id": "A010",
+      "class_name": "Yoga",
+      "session_start_date": "2026-11-19",
+      "session_start_hour": "18:00",
+      "duration_min": 60,
+      "instructor": {
+        "instructor_id": "I001",
+        "name": "Emma Lee"
+      },
+      "session_status": "completed",
+      "booking_status": "booked",
+      "attended": false
+    },
+    {
+      "booking_id": "B005",
+      "activity_id": "A011",
+      "class_name": "HIIT",
+      "session_start_date": "2026-11-24",
+      "session_start_hour": "18:30",
+      "duration_min": 45,
+      "instructor": {
+        "instructor_id": "I003",
+        "name": "Marcus Diaz"
+      },
+      "session_status": "completed",
+      "booking_status": "cancelled"
+    },
+    {
+      "booking_id": "B006",
+      "activity_id": "A010",
+      "class_name": "Yoga",
+      "session_start_date": "2026-12-09",
+      "session_start_hour": "18:00",
+      "duration_min": 60,
+      "instructor": {
+        "instructor_id": "I001",
+        "name": "Emma Lee"
+      },
+      "session_status": "scheduled",
+      "booking_status": "waitlisted"
+    },
+    {
+      "booking_id": "B007",
+      "activity_id": "A012",
+      "class_name": "Spin",
+      "session_start_date": "2026-12-03",
+      "session_start_hour": "07:00",
+      "duration_min": 45,
+      "instructor": {
+        "instructor_id": "I003",
+        "name": "Marcus Diaz"
+      },
+      "session_status": "completed",
+      "booking_status": "booked",
+      "attended": true,
+      "class_rating": 5,
+      "rpe_score": 8
+    }
+  ]
+}
