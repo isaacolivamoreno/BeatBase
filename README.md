@@ -208,11 +208,6 @@ Team 10:
 - Carine van Wiechen
 - Catherine Zheng
 
-**Isaac's roles on the project:**
-- Client proposal: Data Analysis Department (with Shubhra Singhal)
-- DP 2: MongoDB setup and data loading (loading the five member documents into the Atlas collection)
-- Final presentation: Interesting Query 2 (member engagement)
-
 ## Credits
 
 BeatBase is a team project by Team 10. All design work, slides, diagrams, data, and queries are the work of the team listed above. BeatBase itself is a fictional client created for the course.
